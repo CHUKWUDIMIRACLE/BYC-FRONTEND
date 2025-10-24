@@ -19,20 +19,20 @@
       rel="stylesheet"
     />
 </head>
-<body>
+<body onload="updateCartCount(), loadCheckout()">
 
-    <nav class="navbar navbar-expand-lg bg-white px-lg-4 py-lg-3">
+   <nav class="navbar navbar-expand-lg bg-white px-lg-4 py-lg-3">
         <div class="container-fluid">
               <!-- LEFT NAV BAR-->
                 <div class="d-none d-lg-flex">
                     <ul class="navbar-nav me-auto">
-                        <li class="nav-item"><a class="nav-link products" href="#">Shop Products</a></li>
+                        <li class="nav-item"><a class="nav-link products" href="./all_products.html">Shop Products</a></li>
                         <li class="nav-item"><a class="nav-link" href="./blog_1.html">Blog</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog_2.html">FAQ</a></li>
                     </ul>
                 </div>
             <!-- BYC LOGO center -->
-            <a class="navbar-brand mx-lg-auto" href="#">
+            <a class="navbar-brand mx-lg-auto" href="./index.html">
               <img src="./images/BYC LOGO JPG FILE 1.png" alt="BYC Logo">
             </a>
             <!-- RIGHT NAV BAR -->
@@ -42,10 +42,21 @@
                   <li class="nav-item mx-lg-1"><a class="nav-link" href="./contact.html">Contact</a></li>
               </ul>
               <div class="icon-links d-flex align-items-center">
-                  <a href="#"><i class="fas fa-search text-black mx-lg-3"></i></a>
-                  <a href="#"><i class="far fa-user text-black mx-lg-2"></i></a>
-                  <a href="#"><i class="far fa-heart text-black mx-lg-2"></i></a>
-                  <a href="#"><i class="fas fa-shopping-cart text-black mx-lg-2"></i></a>
+                  <a href="#" id="searchBox">
+                    <i class="fas fa-search mx-lg-1"></i>
+                  </a>
+
+                  <!-- <a href="./signUp.html" ><i class="fa-solid fa-user-plus mx-lg-2" id="loggedOut"></i></a> -->
+                  <a href="" class="user-login" id="loggedIn">
+                    <i class="fa-solid fa-user mx-lg-1 " id="loggedIn">
+                      <span class="status-dot"></span>
+                    </i>
+                  </a>
+                  <a href="./wishlist.html"><i class="far fa-heart mx-lg-2 me-lg-3" id="fa-heart"></i></a>
+                  <a href="./cart_1.html"  class="cart-icon">
+                     <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                  </a>
               </div>
             </div>
             <!-- Mobile Toggler -->
@@ -56,156 +67,159 @@
           <!-- Mobile Menu -->
         <div class="collapse navbar-collapse d-lg-none" id="mobileMenu">
             <ul class="navbar-nav text-end ">
-                <li class="nav-item d-lg-none"><a class="nav-link" href="#">Shop Products</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link" href="./all_products.html">Shop Products</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./blog_1.html">Blog</a></li>
-                <li class="nav-item d-lg-none"><a class="nav-link" href="#">FAQ</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link" href="./blog_2.html">FAQ</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./about_us.html">About Us</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./contact.html">Contact</a></li>
-                <li class="nav-item text-end justify-content-start gap-3 mt-2">
-                  <a href="#"><i class="fas fa-search text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="far fa-user text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="far fa-heart text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="fas fa-shopping-cart text-dark d-lg-none"></i></a>
+                 <li class="nav-item d-flex justify-content-end  gap-3 mt-1 text-start">
+               
+                  <a href="" id="searchBox" class="d-lg-none"><i id="searchToggle" class="fas fa-search text-dark"></i></a>
+                  <!-- <a href="./signUp.html" class="d-lg-none"><i class="fa-solid text-dark fa-user-plus mx-lg-2 regIcon text-dark" id="loggedOut"></i></a> -->
+                  <a href="" class="user-login text-dark" id="loggedIn">
+                    <i class="fa-solid fa-user mx-lg-2 " id="loggedIn">
+                      <span class="status-dot"></span>
+                    </i>
+                  </a>
+                  <a href="wishlist.html" class="d-lg-none"><i class="far fa-heart text-dark" id="fa-heart"></i></a>
+                  <a href="./cart.html"  class="cart-icon text-dark d-lg-none">
+                     <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                </a>
                 </li>
             </ul>
         </div>
-        </nav>
+    </nav>
     
-           
-
-     <main>
-
-
+        
                  
 
 
-        <div class="container-fluid px-lg-4" >
+    
 
-          <div class="col"></div>
+       
 
-            <div class="row g-3">
-  <!-- Left: Product Image -->
-  <div class="col-12 col-md-2 text-center">
-    <img src="images/Image (1).png" alt="Product" class="img-fluid top_img rounded">
-  </div>
-
-  <!-- Middle: Product Details -->
-  <div class="col-12 col-md-6 border-end">
-    <h6 class="fw-bold mb-1">MEN BOXERS</h6>
-    <p class="mb-1 fw-bold">BYC 1166</p>
-    <p class="text-muted small mb-2">100% Cotton 12 Pieces Of Mens Boxer</p>
-    <h5 class="fw-bold mb-2">₦2,800.00</h5>
-    <p class="mb-2">Quantity: <span class="fw-bold">1</span></p>
-    <button class="btn btn-danger px-3">Modify Cart</button>
-  </div>
-
-  <!-- Right: Cart Totals -->
-  <div class="col-12 col-md-4">
-    <div class="p-3 h-100 d-flex flex-column justify-content-between">
-      <div>
-        <div class="d-flex justify-content-between mb-2">
-          <span>Subtotal</span>
-          <span>₦2,800.00</span>
-        </div>
-        <div class="d-flex justify-content-between mb-2">
-          <span>Delivery fee</span>
-          <span>₦2,800.00</span>
-        </div>
-      </div>
-      <hr class="my-2">
-      <div class="d-flex justify-content-between fw-bold">
-        <span>Total</span>
-        <span>₦2,800.00</span>
-      </div>
-    </div>
-  </div>
+    <!-- CHECKOUT SECTION -->
+     <main class="container shadow rounded px-4 px-md-1 px-lg-0 mt-5 mb-lg-4 mx-lg-5">
+        <div class="px-4">
+            <h6 class=" pb-1 pt-4 fw-bold fs-5">Order Summary <span id="cartLength"></span> items(s)</h6>
+            <hr class="border ">
         </div>
 
 
-          <hr class="checkout_line" style="border: 2px solid grey; margin-bottom: 45px; margin-top: 29px;">
-
-        
-
-  <!-- Shipping address -->
-
-            <div class="row">
-                <div class="d-flex checkout_header_2" >
-
-                     <h4 class="fw-bolder SHIPPING">SHIPPING ADDRESS</h4>
-                     <h4 class="fw-bolder d-none d-lg-block">CHECKOUT</h4>
-
-                   
+        <!-- Totals -->
+        <div  class="checkout-container px-lg-4" style="display:flex; gap:2rem; align-items:flex-start;">
+            <!-- LEFT: Products -->
+            <div id="" class="checkout-products" style="flex:2;">
+                <!-- <h2>Your Cart</h2> -->
+                <div id="checkout-summary"></div>
+            </div>
+            <!-- RIGHT: Totals -->
+            <div  class="checkout-summary border-start ps-4" style="flex:1;">
+                <div class="summary-row" style="display:flex; justify-content:space-between;">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₦0</span>
                 </div>
-
-                 <hr style="border: 1px solid grey;">
-
-                <div class="col-lg-6 col-md-6 col-sm-12">                   
-
-                    <form action="">
-
-                        <div class="mb-3">
-                             <label for="Full Name" class="form-label">Full Name</label>
-                             <input type="text" class="form-control" id="Full Name" placeholder="Full Name" required style="border-color: #BD3A3A;">
-                        </div>
-
-
-                        <div class="mb-3">
-                             <label for="Company name" class="form-label">Company (optional)</label>
-                             <input type="text" class="form-control" id="Company name" placeholder="Company name" required style="border-color: #BD3A3A;">
-                        </div>
-
-
-                        <div class="mb-3">
-                             <label for="Country / Region" class="form-label">Country / Region</label>
-                             <input type="text" class="form-control" id="Country / Region" placeholder="Country / Region" required style="border-color: #BD3A3A;">
-                        </div>
-
-
-                        <div class="mb-3">
-                             <label for="Town / City" class="form-label">Town / City</label>
-                             <input type="text" class="form-control" id="Town / City" placeholder="Town / City" required style="border-color: #BD3A3A;">
-                        </div>
-
-
-                        <div class="mb-3">
-                             <label for="State" class="form-label">State</label>
-                             <input type="text" class="form-control" id="State" placeholder="State" required style="border-color: #BD3A3A;">
-                        </div>
-
-
-                        <div class="mb-3">
-                             <label for="Phone" class="form-label">Phone</label>
-                             <input type="number" class="form-control" id="Phone" placeholder="Phone" required style="border-color: #BD3A3A;">
-                        </div>
-
-
-                        <div class="mb-3">
-                             <label for="email" class="form-label">email</label>
-                             <input type="email" class="form-control " id="email" placeholder="email" required style="border-color: #BD3A3A;">
-                        </div>
-
-                        <button type="submit" class="btn mb-sm-5  w-100 submit_btn " style="background-color:#BD3A3A; color:white; margin-top: 30px;">LOGIN</button>
-
-
-                    </form>
-
+                <div class="summary-row my-3" style="display:flex; justify-content:space-between;">
+                    <span>Delivery Fee</span>
+                    <span id="delivery">₦1000</span>
                 </div>
-                <div class="col-lg-6 col-md-6 col-sm-12 ps-lg-5">
-
-                    <h4 class="fw-bolder d-block d-lg-none">CHECKOUT</h4>
-
-                    <img src="./images/checkout.png" alt="" class="img-fluid ms-lg-5">
-
-                    <button type="submit" class="btn mb-sm-5  place_btn ms-lg-5 ms-md-0" style="background-color:#BD3A3A; color:white; ">Place order</button>
-
-
+                <hr class="border mt-4">
+                <div class="summary-row mt-1" style="display:flex; justify-content:space-between; font-weight:bold;">
+                    <span>Total</span>
+                    <span id="total">₦0</span>
                 </div>
             </div>
         </div>
-
-
-
+        <section id="checkOut" class="check-items p-lg-4">
+            <div class="row">
+                <!-- Left: Products + Customer details -->
+              <hr class="border">
+                <!-- Customer Details -->
+                <div class="col-sm-12 col-md-6 col-lg-5 col-xlg-6 ">
+                    <p class="fw-bold">SHIPPING ADDRESS</p>
+              <hr class="border">
+                    <form id="customerForm">
+                        <div class="mb-2">
+                            <label for="custName" class="form-label">Full Name</label>
+                            <input type="text" id="custName" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label for="custCompany" class="form-label">Company Name (optional)</label>
+                            <input type="text" id="custCompany" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label for="custcountry" class="form-label">Country/Region</label>
+                            <input type="text" id="custCountry" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label for="custTown" class="form-label">Town/City</label>
+                            <input type="text" id="custTown" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label for="custState" class="form-label">State</label>
+                            <input type="text" id="custState" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label for="custaddress" class="form-label">Address</label>
+                            <input type="text" id="custaddress" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label for="custPhone" class="form-label">Phone</label>
+                            <input type="text" id="custPhone" class="form-control" >
+                        </div>
+                        <div class="mb-2">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" id="custEmail" class="form-control" >
+                        </div>
+                        <!-- <div class="mb-2">
+                            <label for="custAddress" class="form-label">Email Address</label>
+                            <textarea id="custAddress" class="form-control" rows="2" required></textarea>
+                        </div> -->
+                        <!-- <input type="submit" class="btn btn-danger w-100 my-4" value="submit" onclick="registerCustomer(event)"> -->
+                    </form>
+                        <div class="cart-submit">
+                      <input type="submit" class="btn btn-danger w-100 my-4" value="submit" onclick="registerCustomer(event)">
+                </div>
+                    </div>
+                <!-- Right: Payment -->
+                <div class="col-sm-12 col-md-6 col-lg-6 col-xlg-6 pe-lg-0  ms-lg-5 ps-lg-5">
+                    <P class="fw-bold mb-4">PAYMENT METHOD</P>
+                   <hr class="border">
+                    <div class=" rounded p-2 p-lg-4" style="background-color: #FFF8F8; margin-top: 2rem;">
+                        <div>
+                            <div class="d-flex">
+                                <input class="" type="radio" name="paymentOption" id="payCard" value="cod">
+                            <label class="form-check-label ms-3" for="payCard">Direct bank transfer</label>
+                            </div>
+                            <p class="p-2 ms-lg-5 bg-light" style="font-size: 10px;">Make your payment directly into our bank account. <br> Please use your Order ID as the payment reference. <br> Your order will not be shipped until the funds have cleared in our account.</p>
+                        </div>
+                        <div id="onlinePayment" class="d-flex align-items-center justify-content-between mt-5 paymentCard">
+                            <div class="d-flex">
+                                <input class="" type="radio" name="paymentOption" id="paystack" value="paystack">
+                                <label class="form-check-label ms-3" for="paystack">secured online payment</label>
+                            </div>
+                            <div class="border p-2 rounded">
+                                <img src="./images/PAYSTACK.jpg" id="paystack" alt="" class="image-fluid payimg" style="width: 180px;">
+                            </div>
+                        </div>
+                        <div class="ms-lg-5 ms-2 mb-2" style="margin-top: 4rem; font-size: 10px;">Your personal data will be used to process your order, support your experience throughout this website, and for other purposes described in our privacy policy.</div>
+                    </div>
+                    <button class="btn text-light w-100 mt-3 mb-5" style="background-color: #BD3A3A;" onclick="placeOrder(event)" >Place Order</button>
+                    
+                </div>
+            </div>
+        </section>
     </main>
+
+
+
+
+
+
+
+
+  
 
 
     <footer class=" mt-5 py-4 pb-2 px-3 footer-font" style="background-color: #212121;">
@@ -273,7 +287,12 @@
 
       
 
-        
+         <!-- index.js -->
+    <!-- <script src="trash.js"></script> -->
+            <script src="text.js"></script>
+  
+     <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
       <script
       src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
       integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
@@ -286,3 +305,5 @@
     ></script>
 </body>
 </html>
+
+

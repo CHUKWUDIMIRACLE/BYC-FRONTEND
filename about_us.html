@@ -23,18 +23,18 @@
 </head>
 <body>
 
-     <nav class="navbar navbar-expand-lg bg-white px-lg-4 py-lg-3">
+    <nav class="navbar navbar-expand-lg bg-white px-lg-4 py-lg-3">
         <div class="container-fluid">
               <!-- LEFT NAV BAR-->
                 <div class="d-none d-lg-flex">
                     <ul class="navbar-nav me-auto">
-                        <li class="nav-item"><a class="nav-link products" href="#">Shop Products</a></li>
+                        <li class="nav-item"><a class="nav-link products" href="./all_products.html">Shop Products</a></li>
                         <li class="nav-item"><a class="nav-link" href="./blog_1.html">Blog</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog_2.html">FAQ</a></li>
                     </ul>
                 </div>
             <!-- BYC LOGO center -->
-            <a class="navbar-brand mx-lg-auto" href="#">
+            <a class="navbar-brand mx-lg-auto" href="./index.html">
               <img src="./images/BYC LOGO JPG FILE 1.png" alt="BYC Logo">
             </a>
             <!-- RIGHT NAV BAR -->
@@ -44,10 +44,21 @@
                   <li class="nav-item mx-lg-1"><a class="nav-link" href="./contact.html">Contact</a></li>
               </ul>
               <div class="icon-links d-flex align-items-center">
-                  <a href="#"><i class="fas fa-search text-black mx-lg-3"></i></a>
-                  <a href="#"><i class="far fa-user text-black mx-lg-2"></i></a>
-                  <a href="#"><i class="far fa-heart text-black mx-lg-2"></i></a>
-                  <a href="#"><i class="fas fa-shopping-cart text-black mx-lg-2"></i></a>
+                  <a href="#" id="searchBox">
+                    <i class="fas fa-search mx-lg-1"></i>
+                  </a>
+
+                  <!-- <a href="./signUp.html" ><i class="fa-solid fa-user-plus mx-lg-2" id="loggedOut"></i></a> -->
+                  <a href="" class="user-login" id="loggedIn">
+                    <i class="fa-solid fa-user mx-lg-1 " id="loggedIn">
+                      <span class="status-dot"></span>
+                    </i>
+                  </a>
+                  <a href="./wishlist.html"><i class="far fa-heart mx-lg-2 me-lg-3" id="fa-heart"></i></a>
+                  <a href="./cart_1.html"  class="cart-icon">
+                     <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                  </a>
               </div>
             </div>
             <!-- Mobile Toggler -->
@@ -58,16 +69,25 @@
           <!-- Mobile Menu -->
         <div class="collapse navbar-collapse d-lg-none" id="mobileMenu">
             <ul class="navbar-nav text-end ">
-                <li class="nav-item d-lg-none"><a class="nav-link" href="#">Shop Products</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link" href="./all_products.html">Shop Products</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./blog_1.html">Blog</a></li>
-                <li class="nav-item d-lg-none"><a class="nav-link" href="#">FAQ</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link" href="./blog_2.html">FAQ</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./about_us.html">About Us</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./contact.html">Contact</a></li>
-                <li class="nav-item text-end justify-content-start gap-3 mt-2">
-                  <a href="#"><i class="fas fa-search text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="far fa-user text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="far fa-heart text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="fas fa-shopping-cart text-dark d-lg-none"></i></a>
+                 <li class="nav-item d-flex justify-content-end  gap-3 mt-1 text-start">
+               
+                  <a href="" id="searchBox" class="d-lg-none"><i id="searchToggle" class="fas fa-search text-dark"></i></a>
+                  <!-- <a href="./signUp.html" class="d-lg-none"><i class="fa-solid text-dark fa-user-plus mx-lg-2 regIcon text-dark" id="loggedOut"></i></a> -->
+                  <a href="" class="user-login text-dark" id="loggedIn">
+                    <i class="fa-solid fa-user mx-lg-2 " id="loggedIn">
+                      <span class="status-dot"></span>
+                    </i>
+                  </a>
+                  <a href="wishlist.html" class="d-lg-none"><i class="far fa-heart text-dark" id="fa-heart"></i></a>
+                  <a href="./cart.html"  class="cart-icon text-dark d-lg-none">
+                     <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                </a>
                 </li>
             </ul>
         </div>
@@ -76,7 +96,7 @@
 
 
           <div class="container-fluid ps-lg-5 pages-nav d-none d-lg-block  " style="margin-top: 55px; margin-bottom: 85px;"> 
-            <a href="" style="color: #00000080; text-decoration: none;">Home</a>
+            <a href="./index.html" style="color: #00000080; text-decoration: none;">Home</a>
             <span style="color: #00000080;">&gt;</span>
             <span><a href="" style="color: #00000080; text-decoration: none;">About Us</a></span>
            </div >
@@ -103,7 +123,7 @@
                     </div>
                     <div class="col-sm-12 col-md-12 col-lg-5">
                         <h3 class="">ABOUT BYC AFRICA</h3>
-                        <p class="" style="font-size: 29px; font-weight: 400;">We are the sole distributor of BYC products in Africa. We import BYC products from Korea and distribute them to African countries through Onamik Holdings Limited.</p>
+                        <p class="" style="font-size: 29px; font-weight: 400; ">We are the sole distributor of BYC products in Africa. We import BYC products from Korea and distribute them to African countries through Onamik Holdings Limited.</p>
                     </div>
 
 
@@ -267,178 +287,25 @@
 
         <!-- RECENTLY VIEWD -->
 
-        <div class="container-fluid px-lg-5  mt-lg-5 pt-lg-5 mb-lg-5 pb-lg-5 " >
+        
+      <div class="container-fluid px-lg-5  mt-lg-5 pt-lg-5 mb-lg-5 pb-lg-5 " >
 
-             <div class="row card_container ">
+            <div class="row card_container ">
 
                  <div class="d-flex justify-content-between">
                      <h4 class="fw-bold">Recently Viewed</h4>
-                    <span><a class="text-decoration-none text-danger fw-bolder" href="#">See all &gt;</a></span>
+                    <span><a class="text-decoration-none text-danger fw-bolder" href="./all_products.html">See all &gt;</a></span>
                      
                  </div>
-                 <hr style="border: 2px solid grey;">
-
-               
-
-                    <div class="col-lg-2 col-md-4 col-sm-12 " style="width: 20%;">
-                     <div class="card_about card-top mt-3">
-                                <img src="./images/Frame 71.png" class="card-img-top " alt="...">
-                                <div class="card-bodys">
-                                    <div class="pt-4">
-                                    <small class="card-title fw-bold" style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1163</p>
-                                    </div>
-                                    <p class="card-text" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-text"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦1,900.00</small></p>
-                                </div>
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-3 pt-3">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-                     </div>
-                    </div>
+                 <hr style="border: 1px solid grey;">   
 
 
-                    <div class="col-lg-2 col-md-4 col-sm-12 " style="width: 20%;">
-                     <div class="card_about card-top mt-3">
-                                <img src="./images/Frame 71.png" class="card-img-top " alt="...">
-                                <div class="card-bodys">
-                                    <div class="pt-4">
-                                    <small class="card-title fw-bold" style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1163</p>
-                                    </div>
-                                    <p class="card-text" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-text"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦1,900.00</small></p>
-                                </div>
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-3 pt-3">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-                     </div>
-                    </div>
-
-
-                    <div class="col-lg-2 col-md-4 col-sm-12 " style="width: 20%;">
-                     <div class="card_about card-top mt-3">
-                                <img src="./images/Frame 71.png" class="card-img-top " alt="...">
-                                <div class="card-bodys">
-                                    <div class="pt-4">
-                                    <small class="card-title fw-bold" style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1163</p>
-                                    </div>
-                                    <p class="card-text" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-text"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦1,900.00</small></p>
-                                </div>
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-3 pt-3">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-                     </div>
-                    </div>
-
-
-                    <div class="col-lg-2 col-md-4 col-sm-12 " style="width: 20%;">
-                     <div class="card_about card-top mt-3">
-                                <img src="./images/Frame 71.png" class="card-img-top " alt="...">
-                                <div class="card-bodys">
-                                    <div class="pt-4">
-                                    <small class="card-title fw-bold" style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1163</p>
-                                    </div>
-                                    <p class="card-text" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-text"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦1,900.00</small></p>
-                                </div>
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-3 pt-3">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-                     </div>
-                    </div>
-
-
-                    <div class="col-lg-2 col-md-4 col-sm-12 " style="width: 20%;">
-                     <div class="card_about card-top mt-3">
-                                <img src="./images/Frame 71.png" class="card-img-top " alt="...">
-                                <div class="card-bodys">
-                                    <div class="pt-4">
-                                    <small class="card-title fw-bold" style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1163</p>
-                                    </div>
-                                    <p class="card-text" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-text"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦1,900.00</small></p>
-                                </div>
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-3 pt-3">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-                     </div>
-                    </div>
-
-
+                <div id="recentlyViews" class="row"></div>
                     
-            </div  >
+            </div >
 
-        </div>
+
+      </div>
         
            
 
@@ -513,6 +380,15 @@
     </footer>
 
 
+
+
+         <!-- index.js -->
+    <script src="index.js"></script>
+    <!-- main.js -->
+    <script src="main.js"></script>
+
+     <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
       <script
       src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
       integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"

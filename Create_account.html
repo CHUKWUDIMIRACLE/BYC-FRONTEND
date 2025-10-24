@@ -86,11 +86,11 @@
       <form>
         <!-- Full Name -->
         <div class="mb-3">
-          <label for="fullname" class="form-label">Full Name</label>
+          <label for="Name" class="form-label">Full Name</label>
           <input 
             type="text" 
             class="form-control border-danger" 
-            id="fullname" 
+            id="Name" 
             placeholder="Full Name" 
             required
           >
@@ -98,11 +98,11 @@
 
         <!-- Email -->
         <div class="mb-3">
-          <label for="emailAddress" class="form-label">Email Address</label>
+          <label for="Email" class="form-label">Email Address</label>
           <input 
             type="email" 
             class="form-control border-danger" 
-            id="emailAddress" 
+            id="Email" 
             placeholder="Email" 
             required
           >
@@ -110,11 +110,11 @@
 
         <!-- Password -->
         <div class="mb-3">
-          <label for="passwordCreate" class="form-label">Password</label>
+          <label for="Password" class="form-label">Password</label>
           <input 
             type="password" 
             class="form-control border-danger" 
-            id="passwordCreate" 
+            id="Password" 
             placeholder="Password" 
             minlength="6"
             required
@@ -123,11 +123,11 @@
 
         <!-- Confirm Password -->
         <div class="mb-4">
-          <label for="confirmPassword" class="form-label">Confirm Password</label>
+          <label for="ConfirmPassword" class="form-label">Confirm Password</label>
           <input 
             type="password" 
             class="form-control border-danger" 
-            id="confirmPassword" 
+            id="ConfirmPassword" 
             placeholder="Confirm Password" 
             minlength="6"
             required
@@ -136,7 +136,8 @@
 
         <!-- Submit -->
         <button 
-          type="submit" 
+          onclick="custSignup(event) "
+          type="button" 
           class="btn w-100 text-white fw-bold" 
           style="background-color:#BD3A3A;"
         >
@@ -145,7 +146,7 @@
       </form>
     </div>
   </div>
-</div>
+    </div>
 
     
 
@@ -214,6 +215,10 @@
     </footer>
 
 
+    <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="index.js"></script>
  <script
       src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
       integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BYC</title>
+    <title>Blog</title>
     <link rel="icon" href="./images/BYC LOGO JPG FILE 1.png" />
     <link rel="stylesheet" href="./index.css" />
 
@@ -20,20 +20,20 @@
     />
   </head>
 
-  <body>
+  <body onload="loadSingleBlog(), loadHeroBlogs()">
 
-    <nav class="navbar navbar-expand-lg bg-white px-lg-4 py-lg-3">
+   <nav class="navbar navbar-expand-lg bg-white px-lg-4 py-lg-3">
         <div class="container-fluid">
               <!-- LEFT NAV BAR-->
                 <div class="d-none d-lg-flex">
                     <ul class="navbar-nav me-auto">
-                        <li class="nav-item"><a class="nav-link products" href="#">Shop Products</a></li>
+                        <li class="nav-item"><a class="nav-link products" href="./all_products.html">Shop Products</a></li>
                         <li class="nav-item"><a class="nav-link" href="./blog_1.html">Blog</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog_2.html">FAQ</a></li>
                     </ul>
                 </div>
             <!-- BYC LOGO center -->
-            <a class="navbar-brand mx-lg-auto" href="#">
+            <a class="navbar-brand mx-lg-auto" href="./index.html">
               <img src="./images/BYC LOGO JPG FILE 1.png" alt="BYC Logo">
             </a>
             <!-- RIGHT NAV BAR -->
@@ -43,10 +43,21 @@
                   <li class="nav-item mx-lg-1"><a class="nav-link" href="./contact.html">Contact</a></li>
               </ul>
               <div class="icon-links d-flex align-items-center">
-                  <a href="#"><i class="fas fa-search text-black mx-lg-3"></i></a>
-                  <a href="#"><i class="far fa-user text-black mx-lg-2"></i></a>
-                  <a href="#"><i class="far fa-heart text-black mx-lg-2"></i></a>
-                  <a href="#"><i class="fas fa-shopping-cart text-black mx-lg-2"></i></a>
+                  <a href="#" id="searchBox">
+                    <i class="fas fa-search mx-lg-1"></i>
+                  </a>
+
+                  <!-- <a href="./signUp.html" ><i class="fa-solid fa-user-plus mx-lg-2" id="loggedOut"></i></a> -->
+                  <a href="" class="user-login" id="loggedIn">
+                    <i class="fa-solid fa-user mx-lg-1 " id="loggedIn">
+                      <span class="status-dot"></span>
+                    </i>
+                  </a>
+                  <a href="./wishlist.html"><i class="far fa-heart mx-lg-2 me-lg-3" id="fa-heart"></i></a>
+                  <a href="./cart_1.html"  class="cart-icon">
+                     <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                  </a>
               </div>
             </div>
             <!-- Mobile Toggler -->
@@ -57,151 +68,88 @@
           <!-- Mobile Menu -->
         <div class="collapse navbar-collapse d-lg-none" id="mobileMenu">
             <ul class="navbar-nav text-end ">
-                <li class="nav-item d-lg-none"><a class="nav-link" href="#">Shop Products</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link" href="./all_products.html">Shop Products</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./blog_1.html">Blog</a></li>
-                <li class="nav-item d-lg-none"><a class="nav-link" href="#">FAQ</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link" href="./blog_2.html">FAQ</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./about_us.html">About Us</a></li>
                 <li class="nav-item d-lg-none"><a class="nav-link" href="./contact.html">Contact</a></li>
-                <li class="nav-item text-end justify-content-start gap-3 mt-2">
-                  <a href="#"><i class="fas fa-search text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="far fa-user text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="far fa-heart text-dark d-lg-none"></i></a>
-                  <a href="#"><i class="fas fa-shopping-cart text-dark d-lg-none"></i></a>
+                 <li class="nav-item d-flex justify-content-end  gap-3 mt-1 text-start">
+               
+                  <a href="" id="searchBox" class="d-lg-none"><i id="searchToggle" class="fas fa-search text-dark"></i></a>
+                  <!-- <a href="./signUp.html" class="d-lg-none"><i class="fa-solid text-dark fa-user-plus mx-lg-2 regIcon text-dark" id="loggedOut"></i></a> -->
+                  <a href="" class="user-login text-dark" id="loggedIn">
+                    <i class="fa-solid fa-user mx-lg-2 " id="loggedIn">
+                      <span class="status-dot"></span>
+                    </i>
+                  </a>
+                  <a href="wishlist.html" class="d-lg-none"><i class="far fa-heart text-dark" id="fa-heart"></i></a>
+                  <a href="./cart.html"  class="cart-icon text-dark d-lg-none">
+                     <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="cart-count">0</span>
+                </a>
                 </li>
             </ul>
         </div>
     </nav>
 
 
-    <main>
+    <!-- <main> -->
 
 
          <div class="container-fluid ps-lg-5 pages-nav d-none d-lg-block  " style="margin-top: 55px;"> 
-            <a href="" style="color: #00000080; text-decoration: none;">Home</a>
+            <a href="./index.html" style="color: #00000080; text-decoration: none;">Home</a>
             <span style="color: #00000080;">&gt;</span>
             <span><a href="" style="color: #00000080; text-decoration: none;">Blog</a></span>
            </div >
 
-      <div id="blog_header" class="col-sm-12 col-md-12 col-lg-12 text-center">
-        <p>How important are shoes in your style?</p>
-      </div>
-
-      
-
-      <!-- main blog -->
-      <div  class="container-fluid px-lg-4">
-        <p id="fist_main_blog_text" class="m-lg-5">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do </p>
-        <img id="blog_first_img" class="m-lg-5" src="./images/blog_first_img.png" alt="">
-        <p  id="second_main_blog_text" class="m-lg-5">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor doAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet..Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud ametAmet minim mollit non deserunt ullamco est sit aliqua dolor do  </p>
-      </div>
-      <!-- main blog -->
 
 
-        <!-- product Card -->
-       <section class="container-fluid sec5 ">
-      <div id="second_blog_header" class="col-sm-12 col-md-12 col-lg-12 text-center">
-        <p>More Blog news</p>
-      </div>
-      <!-- row for the 3 product cards -->
-      <div class="row mx-lg-5 ">
-          <!-- Product Card 1 left-->
-          <div class="card-sec5 mb-3 mb-lg-0 col-sm-12 col-md-12 col-lg-4" style=" width: 30rem;">
-                <img src="./images/Frame 169.png" class="img-fluid card-sec5-img" alt="...">
-                <div class="card-body ps-lg-5 my-lg-4" >
-                    <div id="author_views" class="d-flex  align-items-center mb-3" style=" background-color: #E0E0E0; width: 350px;">
-                        <img src="./images/Image.png" alt="" class="me-4 me-lg-5 author_views_img">
-                        <!-- down section below image  -->
-                        <span><i class="fa-slab-press fa-regular fa-eye ms-lg-3 me-2 me-lg-2"></i></span>
-                        <span class="me-lg-5">35</span>
-                        <span><i class="fa-regular fa-heart me-2 ms-lg-0 ms-5"></i></span>
-                        <span>23</span>
-                    </div>
-                    <div class="wf mb-3 wade_div mb-lg-5">
-                        <span class="wade">Wade Warren</span>
-                        <span class="ms-lg-5 ms-4 " style="color: grey;"> Fashion Designer</span>
-                    </div>
-                    <h3 class="card-text my-2 my-lg-4">How important are clothes <br>in your style?</h3>
-                    <p class="card-tet mb-5 mb-lg-5">Amet minim mollit non deserunt ullamco est sit aliqua <br>dolor do amet sint. Velit officia consequat duis enim <br> velit mollit. Exercitation veniam consequat sunt nostrud <br> amet.</p>
-                     <div>
-                      <a class="btn-tagl me-lg-2 btn btn-outline-dark text-black text-decoration-none mb-5" href="#" role="button">Read more<i class="fa-solid fa-arrow-right fa-l p-2 arrow-btn"></i></a>
 
-          </div>                </div>
+     <main class="home-blog">
+      <!-- breadcrumb here  -->
+       
+        <!-- Main Single Blog Section -->
+        <section class="container my-5">
+            <div class="text-center">
+          <h1 class="my-3 my-lg-5 pb-lg-5 px-2 text-start text-lg-center homeHeadng">How important are shoes in your style?</h1>
+        </div>
+            <div id="singleBlog" class="text-center">
+                <!-- Blog content will be injected here -->
             </div>
-            <!-- Product Card 2 middle -->
-               <div class="card-sec5 mb-3 mb-lg-0 col-sm-12 col-md-12 col-lg-4" style=" width: 30rem;">
-                <img src="./images/Frame 169 (1).png" class="img-fluid card-sec5-img" alt="...">
-                <div class="card-body ps-lg-5 my-lg-4">
-                    <div id="author_views" class="d-flex  align-items-center mb-3" style=" background-color: #E0E0E0; width: 350px;">
-                        <img src="./images/Image.png" alt="" class="me-4 me-lg-5 author_views_img">
-                        <!-- down section below image  -->
-                        <span><i class="fa-slab-press fa-regular fa-eye ms-lg-3 me-2 me-lg-2"></i></span>
-                        <span class="me-lg-5">35</span>
-                        <span><i class="fa-regular fa-heart me-2 ms-lg-0 ms-5"></i></span>
-                        <span>23</span>
-                    </div>
-                    <div class="wf mb-3 wade_div mb-lg-5">
-                        <span class="wade">Wade Warren</span>
-                        <span class="ms-lg-5 ms-4 " style="color: grey;"> Fashion Designer</span>
-                    </div>
-                    <h3 class="card-text my-2 my-lg-4">How important are clothes <br>in your style?</h3>
-                    <p class="card-tet mb-5 mb-lg-5">Amet minim mollit non deserunt ullamco est sit aliqua <br>dolor do amet sint. Velit officia consequat duis enim <br> velit mollit. Exercitation veniam consequat sunt nostrud <br> amet.</p>
-                    <div>
-                      <a class="btn-tagl me-lg-2 btn btn-outline-dark text-black text-decoration-none mb-5" href="#" role="button">Read more<i class="fa-solid fa-arrow-right fa-l p-2 arrow-btn"></i></a>
+        </section>
+        <!-- More Blog News Section -->
+        <section class="container-fluid index-sec5 sec5 py-5">
+  <div class="text-center mb-5">
+    <h2 class="fw-bold mb-4">Latest Blog Posts</h2>
+    <div id="blogRow" class="row row-cols-1 row-cols-md-3 g-4 mx-lg-2"></div>
+  </div>
 
-          </div>
-            </div>
-            </div>
-            <!-- Product Card 3 right -->
-               <div class="card-sec5 mb-3 mb-lg-0 col-sm-12 col-md-12 col-lg-4 col-xxl-4" style=" width: 30rem;">
-                <img src="./images/Frame 169 (2).png" class="img-fluid card-sec5-img" alt="...">
-                <div class="card-body ps-lg-5 my-lg-4">
-                <div id="author_views" class="d-flex  align-items-center mb-3" style=" background-color: #E0E0E0; width: 350px;">
-                        <img src="./images/Image.png" alt="" class="me-4 me-lg-5 author_views_img">
-                        <!-- down section below image  -->
-                        <span><i class="fa-slab-press fa-regular fa-eye ms-lg-3 me-2 me-lg-2"></i></span>
-                        <span class="me-lg-5">35</span>
-                        <span><i class="fa-regular fa-heart me-2 ms-lg-0 ms-5"></i></span>
-                        <span>23</span>
-                    </div>
-                    <div class="wf mb-3 wade_div mb-lg-5">
-                        <span class="wade">Wade Warren</span>
-                        <span class="ms-lg-5 ms-4 " style="color: grey;"> Fashion Designer</span>
-                    </div>
-                    <h3 class="card-text my-2 my-lg-4">How important are clothes <br>in your style?</h3>
-                    <p class="card-tet mb-5 mb-lg-5">Amet minim mollit non deserunt ullamco est sit aliqua <br>dolor do amet sint. Velit officia consequat duis enim <br> velit mollit. Exercitation veniam consequat sunt nostrud <br> amet.</p>
-                    <div>
-                      <a class="btn-tagl me-lg-2 btn btn-outline-dark text-black text-decoration-none mb-5" href="#" role="button">Read more<i class="fa-solid fa-arrow-right fa-l p-2 arrow-btn"></i></a>
-
-          </div>                </div>
-            </div>
-      </div>
-      
-    </section>
-        <!-- product Card -->
+  <nav id="pagination" aria-label="Page navigation">
+    <ul class="pagination justify-content-center mb-0">
+      <li class="page-item"><a class="page-link text-black" href="#">&laquo;</a></li>
+      <li class="page-item"><a class="page-link text-black" href="#">1</a></li>
+      <li class="page-item"><a class="page-link text-black" href="#">2</a></li>
+      <li class="page-item"><a class="page-link text-black" href="#">&raquo;</a></li>
+    </ul>
+  </nav>
+        </section>
 
 
-        <!-- page navigation -->
-        <nav aria-label="Page navigation">
-        <ul class="pagination justify-content-center mt-lg-5 m">
-          <li class="page-item">
-          <a class="page-link text-black" href="#" aria-label="Previous">
-           <span aria-hidden="true">&laquo;</span>
-          </a>
-        </li>
-        <li class="page-item"><a class="page-link text-black" href="#">1</a></li>
-        <li class="page-item"><a class="page-link text-black" href="#">2</a></li>
-        <li class="page-item " aria-current="page">
-         <a class="page-link text-black" href="#">3</a>
-        </li>
-        <li class="page-item">
-           <a class="page-link text-black" href="#" aria-label="Next">
-         <span aria-hidden="true">&raquo;</span>
-          </a>
-        </li>
-       </ul>
-      </nav>
-        <!-- page navigation -->
 
+
+        
+
+    </main>
+
+
+
+
+         
+
+    
+
+
+        
 
 
 
@@ -267,7 +215,7 @@
                 <p class="mt-5 copyright">All rights Reserved  copyright bycafrica 2021.</p>
            </div>
       </section>
-    </footer>
+      </footer>
 
       <!-- Footer Content -->
 
@@ -275,6 +223,13 @@
 
     </main>
 
+     <!-- index.js -->
+    <script src="index.js"></script>
+    <!-- main.js -->
+    <script src="main.js"></script>
+
+     <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script
       src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
       integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
@@ -285,5 +240,204 @@
       integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
       crossorigin="anonymous"
     ></script>
+
+    <script>
+  // Truncate helper
+  function truncateContent(text, wordLimit) {
+    const words = text.split(" ");
+    if (words.length <= wordLimit) return text;
+    return words.slice(0, wordLimit).join(" ") + "...";
+  }
+  // 1. Load Single Blog
+  async function loadSingleBlog() {
+  const params = new URLSearchParams(window.location.search);
+  const blogId = params.get("id");
+  if (!blogId) {
+    document.getElementById("singleBlog").innerHTML = "<p>No blog ID found in URL.</p>";
+    return;
+  }
+  try {
+    const res = await fetch(`http://localhost:3001/byc/api/blogs/published/${blogId}`);
+    if (!res.ok) throw new Error("Failed to fetch blog");
+    const data = await res.json();
+    console.log("Blog data received:", data);
+    const blog = data.blog; // :white_check_mark: extract actual blog object
+    if (!blog || !blog.content) {
+      document.getElementById("singleBlog").innerHTML = "<p>Blog content not available.</p>";
+      return;
+    }
+    // Split into intro + rest
+    const words = blog.content.split(" ");
+    const intro = words.slice(0, 70).join(" ");
+    const rest = words.slice(30).join(" ");
+    document.getElementById("singleBlog").innerHTML = `
+      <!-- Intro -->
+      <p class="text-muted mb-4">${intro}...</p>
+      <!-- Centered image (first image in array) -->
+      <img src="${Array.isArray(blog.blogImage) ? blog.blogImage[0] : blog.blogImage}"
+        alt="Blog image"
+        class="img-fluid my-3 my-lg-5 rounded"
+        style="max-height: 500px; width: 100%; object-fit: cover;">
+      <!-- Rest of the content -->
+      <p class="text-dark mt-4" style="line-height:1.8;">${rest}</p>
+    `;
+  } catch (err) {
+    console.error("Error loading single blog:", err);
+    document.getElementById("singleBlog").innerHTML = "<p>Error loading blog.</p>";
+  }
+}
+  // 2. Load More Blog News with Pagination
+  async function loadMoreBlogs(page = 1, perPage = 3) {
+    try {
+      const res = await fetch("http://localhost:3001/byc/api/blogs/published");
+      const blogs = await res.json();
+      // Sort latest first
+      const sortedBlogs = blogs.reverse();
+      // Pagination
+      const totalPages = Math.ceil(sortedBlogs.length / perPage);
+      const start = (page - 1) * perPage;
+      const paginatedBlogs = sortedBlogs.slice(start, start + perPage);
+      // Render cards
+      document.getElementById("moreBlogRow").innerHTML = paginatedBlogs.map(blog => `
+        <div class="col med">
+            <div class="card h-100 border-0 rounded-0">
+                <!-- Blog Image -->
+                <img src="${blog.blogImage}" class="rounded-0" alt="Blog image" style=" width: 100%; height: 400px; object-fit: cover;">
+                <div class="card-body text-start ms-2 midh"  style = "height: 500px;">
+                    <!-- Profile & meta -->
+                    <div class="d-flex align-items-center my-3 " style ="background-color : #E0E0E0;">
+                        <img src="${blog.profileImage}" class=" me-2" width="80" height="80" alt="Profile">
+                        <div class="ms-5 d-flex gap-5">
+                            <span ><i class="fa-slab-press fa-regular fa-eye ms-lg-3 me-2 me-lg-2"></i> 35</span>
+                            <span><i class="fa-regular fa-heart me-2 ms-lg-0 ms-5"></i> 23</span>
+                          </div>
+                    </div>
+                    <div class="d-flex gap-2 mb-5">
+                        <small class="fw-bold fs-6">${blog.profileName}</small><br>
+                        <small class="text-muted fs-6">.${blog.ownersProfession}</small>
+                      </div>
+                    <!-- Title -->
+                    <h5 class="fw-bold" style="height: 70px;">${truncateContent(blog.title, 8)}</h5>
+                    <!-- Content -->
+                    <p class="text-muted mb-5" style="height: 90px;">${truncateContent(blog.content, 23)}</p>
+                    <!-- Read More -->
+                    <a class="btn-tag " href="./blog.html#first-blog" role="button">Read more<i class="fa-solid fa-arrow-right fa-l arrow-btn"></i></a>
+                </div>
+            </div>
+        </div>
+      `).join("");
+      // Render pagination
+      document.getElementById("moreBlogPagination").innerHTML = `
+        <li class="page-item ${page === 1 ? 'disabled' : ''}">
+          <a class="page-link" href="#" onclick="loadMoreBlogs(${page - 1}, ${perPage})">&laquo;</a>
+        </li>
+        ${Array.from({ length: totalPages }, (_, i) => `
+          <li class="page-item ${i + 1 === page ? 'active' : ''}">
+            <a class="page-link" href="#" onclick="loadMoreBlogs(${i + 1}, ${perPage})">${i + 1}</a>
+          </li>
+        `).join("")}
+        <li class="page-item ${page === totalPages ? 'disabled' : ''}">
+          <a class="page-link" href="#" onclick="loadMoreBlogs(${page + 1}, ${perPage})">&raquo;</a>
+        </li>
+      `;
+    } catch (err) {
+      console.error("Error loading more blogs:", err);
+    }
+  }
+    </script>
+
+ <script>
+    function truncateContent(text, wordLimit, showMore = false) {
+    const words = text.split(" ");
+    if (words.length <= wordLimit) return text;
+    return words.slice(0, wordLimit).join(" ") + ".";
+  }
+  // Fetch blogs & render
+  async function loadHeroBlogs() {
+    try {
+      const res = await fetch("http://localhost:3001/byc/api/blogs/published");
+      const blogs = await res.json();
+      const heroBlogs = blogs.slice(0, 3); // first 3
+      const blogRow = document.getElementById("blogRow");
+      blogRow.innerHTML = heroBlogs.map(blog => `
+        <div class="col med">
+            <div class="card h-100 border-0 rounded-0">
+                <!-- Blog Image -->
+                <img src="${blog.blogImage}" class="rounded-0" alt="Blog image" style=" width: 100%; height: 400px; object-fit: cover;">
+                <div class="card-body text-start ms-2 midh"  style = "height: 500px;">
+                    <!-- Profile & meta -->
+                    <div class="d-flex align-items-center my-3 " style ="background-color : #E0E0E0;">
+                        <img src="${blog.profileImage}" class=" me-2" width="80" height="80" alt="Profile">
+                        <div class="ms-5 d-flex gap-5">
+                            <span ><i class="fa-slab-press fa-regular fa-eye ms-lg-3 me-2 me-lg-2"></i> 35</span>
+                            <span class="ms-5 me-3 me-lg-1"><i class="fa-regular fa-heart me-2 ms-lg-0 "></i> 23</span>
+                          </div>
+                    </div>
+                    <div class="d-flex gap-2 mb-5">
+                        <small class="fw-bold fs-6">${blog.profileName}</small><br>
+                        <small class="text-muted fs-6">.${blog.ownersProfession}</small>
+                      </div>
+                    <!-- Title -->
+                    <h5 class="fw-bold" style="height: 70px;">${truncateContent(blog.title, 8)}</h5>
+                    <!-- Content -->
+                    <p class="text-muted mb-5" style="height: 90px;">${truncateContent(blog.content, 23)}</p>
+                    <!-- Read More - FIXED: Now includes blog ID -->
+                    <a class="btn-tag" href="./blog_details.html?id=${blog._id || blog.id}" onclick="console.log('Blog ID:', '${blog._id || blog.id}')" role="button">
+                      Read more<i class="fa-solid fa-arrow-right fa-l arrow-btn"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+      `).join("");
+    } catch (err) {
+      console.error("Error loading blogs:", err);
+    }
+  }
+  </script>
+
+  <script>
+// Function to get URL parameters
+function getBlogIdFromUrl() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const blogId = urlParams.get('id');
+    console.log('Blog ID from URL:', blogId); // This should now show the ID
+    return blogId;
+}
+
+// Load blog details
+async function loadBlogDetails() {
+    const blogId = getBlogIdFromUrl();
+    const container = document.getElementById('blogDetailContainer');
+    
+    if (!blogId) {
+        container.innerHTML = '<p>No blog ID found in URL</p>';
+        return;
+    }
+
+    try {
+        const res = await fetch(`http://localhost:3001/byc/api/blogs/${blogId}`);
+        const blog = await res.json();
+        
+        // Display the blog content
+        container.innerHTML = `
+            <h1>${blog.title}</h1>
+            <img src="${blog.blogImage}" alt="${blog.title}" style="width:100%;max-height:500px;object-fit:cover;">
+            <p>${blog.content}</p>
+            <div>
+                <strong>By: ${blog.profileName}</strong>
+                <span> - ${blog.ownerProfession}</span>
+            </div>
+        `;
+    } catch (err) {
+        console.error('Error loading blog details:', err);
+        container.innerHTML = '<p>Error loading blog details</p>';
+    }
+}
+
+// Load when page is ready
+document.addEventListener('DOMContentLoaded', loadBlogDetails);
+</script>
+
+
   </body>
 </html>

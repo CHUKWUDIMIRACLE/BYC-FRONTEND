@@ -21,7 +21,7 @@
     />
 
 </head>
-<body>
+<body onload="loadWishlist()">
 
      <nav class="navbar navbar-expand-lg bg-white px-0 py-0 " >
         <div class="container-fluid" style="background-color: #000000; height: 100px;">
@@ -29,7 +29,7 @@
                 <div class="d-none d-lg-flex ">
                     <ul class="navbar-nav me-auto text-light">
                         <li class="nav-item "><a class="nav-link products text-light " href="#">Shop Products</a></li>
-                        <li class="nav-item"><a class="nav-link text-light" href="./blog_1.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="./blog_details.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link text-light" href="#">FAQ</a></li>
                     </ul>
                 </div>
@@ -81,339 +81,17 @@
 
 
 
-    <div class="container-fluid px-lg-5">
-      <div class="row">
+          <div  class="container-fluid px-lg-5 ">
+            <div  class="row ">
 
-        <h3 class="mb-5 wishlist_header" style="font-weight: 700; font-size: 26px;">Wishlist</h3>
+              <h3 class="mb-5 wishlist_header" style="font-weight: 700; font-size: 26px;">Wishlist</h3>
 
-
-        <div class="col-lg-2 col-md-4 col-sm-12 ms-lg-2  me-lg-5 ">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4 ">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold"  style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3 " id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
+                <div id="wishlist-list" class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4" >
+                    <!-- <div class=""></div> -->
+                  </div>       
+              
+            </div>    
           </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5 ">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-        
-      </div>
-
-      <div class="row " id="wishlist_second_card">
-
-             <div class="col-lg-2 col-md-4 col-sm-12 ms-lg-2  me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-
-        <div class="col-lg-2 col-md-4 col-sm-12 me-lg-5">
-          <img src="./images/Frame 71.png" alt="" class="">
-          <div class="">
-                                     <div class="mt-4">
-                                    <div class="men_wish">
-                                    <small class=" fw-bold " style="font-size: 16px; ">MEN BOXERS</small>
-                                    <p>BYC 1161</p>
-                                    </div>
-                                    <p class="card-tex" style="color: #787885;">Fashionable Men's Underwear Boxer Cotton Underwear 3 In 1</p>
-                                    <p class="card-tex" id="wishlist_price"><small class="text-body-secondary fw-bold" style="font-size: 14px;">₦2,800.00</small></p>
-                                </div>
-
-                                <!-- 5 Star Rated Icons -->
-                                <div class="rated d-flex gap-lg-3 pt-3" id="wishlist_star">
-
-                                    <div style="color: #FB8200;">
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked"></span>
-                                        <span class="fa fa-star checked bg-light"></span>
-                                        <span class="fa fa-star-half checked bg-light"></span>
-                                    </div>
-
-                                    <div>
-                                        <span>4.05</span>
-                                    </div>                                        
-                                    
-                                </div>
-          </div>
-        </div>
-
-      </div>
-
-
-    </div>
 
 
     
@@ -482,6 +160,15 @@
            </div>
       </section>
     </footer>
+
+
+     <!-- index.js -->
+    <!-- <script src="index.js"></script> -->
+    <!-- main.js -->
+    <script src="text.js"></script>
+
+     <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
   
     <script
